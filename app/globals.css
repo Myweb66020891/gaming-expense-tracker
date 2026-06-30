@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+/* ใน v4 เราไม่ต้องกำหนด @layer base แบบเก่าแล้ว สามารถครอบ body ได้เลย */
+body {
+  @apply bg-gray-900 text-white;
+}
